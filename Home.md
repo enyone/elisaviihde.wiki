@@ -61,3 +61,15 @@ Get recordings from folder
 * **status** *string* - recording status (defaults to "all")
 * *returns list* - list of recordings
 * *raises Exception* - on failed api call
+
+getprogram(programid)
+-----
+* **programid** *int* - id of a recording (defaults to 0)
+* *returns dict* - program info
+* *raises Exception* - on failed api call
+
+getstreamuri(programid)
+-----
+* **programid** *int* - id of a recording (defaults to 0)
+* *returns string* - video stream uri
+* *raises Exception* - on failed api call
