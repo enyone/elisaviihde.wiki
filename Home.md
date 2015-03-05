@@ -114,8 +114,8 @@ Get recordings from folder
 ```
 
 getprogram(programid)
-Get program information from a single recording
 -----
+Get program information from a single recording
 * **programid** *int* - id of a recording (defaults to 0)
 * *returns dict* - program info
 * *raises Exception* - on failed api call
@@ -128,8 +128,8 @@ Get program information from a single recording
 ```
 
 getstreamuri(programid)
-Get video stream uri for recording (uri is valid for 4 hours)
 -----
+Get video stream uri for recording (uri is valid for 4 hours)
 * **programid** *int* - id of a recording (defaults to 0)
 * *returns string* - video stream uri
 * *raises Exception* - on failed api call
