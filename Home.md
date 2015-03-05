@@ -50,6 +50,32 @@ Get folder information
 * **folderid** *int* - parent folder id (defaults to 0, which is the root folder)
 * *returns list* - list of folders
 * *raises Exception* - on failed api call
+```
+[
+  { "depth" : 2,
+    "hasHierarchyRecordingRules" : true,
+    "hasNewRecordings" : true,
+    "hasRecordingRules" : true,
+    "id" : 2540806,
+    "locked" : false,
+    "name" : "Dokumentit",
+    "newRecordingsCount" : 97,
+    "open" : false,
+    "parentFolder" : 0,
+    "recordingRules" : [ { "channel" : "Yle TV1",
+          "recordingId" : 239012869,
+          "wildcard" : "*dokumentti*"
+        },
+        { "channel" : "Yle Teema",
+          "recordingId" : 239017157,
+          "wildcard" : "*dokumentti*"
+        }
+      ],
+    "recordingsCount" : 99,
+    "selected" : false
+  }
+]
+```
 
 getrecordings(folderid, page, sortby, sortorder, status)
 -----
@@ -61,12 +87,44 @@ Get recordings from folder
 * **status** *string* - recording status (defaults to "all")
 * *returns list* - list of recordings
 * *raises Exception* - on failed api call
+```
+[
+  { "channel" : "Yle TV2",
+    "channelId" : 38,
+    "description" : "Raha seuraa potilasta Ruotsissa. Minkä mallin valitsee...",
+    "duration" : 2996,
+    "durationMinutes" : 49,
+    "endTimeUTC" : 1422388203000,
+    "finished" : true,
+    "folderId" : 3603265,
+    "isWatched" : false,
+    "name" : "Ajankohtainen kakkonen",
+    "programId" : 1760670,
+    "recordingId" : 0,
+    "recordingState" : "finished",
+    "scrambled" : false,
+    "serviceName" : "Yle TV2",
+    "startTime" : "27.01.2015 21.00",
+    "startTimeFormatted" : "ti 27.01.2015 21.00",
+    "startTimeUTC" : 1422385207000,
+    "thumbnail" : "http://thumbs.elisaviihde.fi/thumbnails/1760670.jpg",
+    "thumbnailUrl" : "//thumbs.elisaviihde.fi/thumbnails/1760670.jpg"
+  }
+]
+```
 
 getprogram(programid)
 -----
 * **programid** *int* - id of a recording (defaults to 0)
 * *returns dict* - program info
 * *raises Exception* - on failed api call
+```
+{ "description" : "Raha seuraa potilasta Ruotsissa. Minkä mallin valitsee...",
+  "name" : "Ajankohtainen kakkonen",
+  "serviceName" : "Yle TV2",
+  "startTimeUTC" : 1422385200000
+}
+```
 
 getstreamuri(programid)
 -----
