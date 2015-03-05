@@ -91,7 +91,7 @@ Get recordings from folder
 [
   { "channel" : "Yle TV2",
     "channelId" : 38,
-    "description" : "Raha seuraa potilasta Ruotsissa. Minkä mallin valitsee...",
+    "description" : "Raha seuraa potilasta Ruotsissa. Minkä mallin val...",
     "duration" : 2996,
     "durationMinutes" : 49,
     "endTimeUTC" : 1422388203000,
@@ -119,7 +119,7 @@ getprogram(programid)
 * *returns dict* - program info
 * *raises Exception* - on failed api call
 ```
-{ "description" : "Raha seuraa potilasta Ruotsissa. Minkä mallin valitsee...",
+{ "description" : "Raha seuraa potilasta Ruotsissa. Minkä mallin val...",
   "name" : "Ajankohtainen kakkonen",
   "serviceName" : "Yle TV2",
   "startTimeUTC" : 1422385200000
