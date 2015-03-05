@@ -37,7 +37,7 @@ Get logged in user info
 getsession()
 -----
 Get session cookies
-* *returns dict* - session cookies
+* *returns dict* - current session cookies
 
 setsession(cookies)
 -----
@@ -48,5 +48,16 @@ getfolders(folderid)
 -----
 Get folder information
 * **folderid** *int* - parent folder id (defaults to 0, which is the root folder)
-* *returns dict* - folder info
+* *returns list* - list of folders
+* *raises Exception* - on failed api call
+
+getrecordings(folderid, page, sortby, sortorder, status)
+-----
+Get recordings from folder
+* **folderid** *int* - folder id (defaults to 0, which is the root folder)
+* **page** *int* - page number (defaults to None, which fetches all recordings) (50 recordings per page if page set)
+* **sortby** *string* - sort column name (defaults to "startTime")
+* **sortorder** *string* - sort order (defaults to "desc")
+* **status** *string* - recording status (defaults to "all")
+* *returns list* - list of recordings
 * *raises Exception* - on failed api call
