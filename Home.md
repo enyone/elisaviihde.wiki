@@ -133,3 +133,9 @@ Get video stream uri for recording (uri is valid for 4 hours)
 * **programid** *int* - id of a recording (defaults to 0)
 * *returns string* - video stream uri
 * *raises Exception* - on failed api call
+
+markwatched(programid)
+-----
+Mark recording as watched
+* **programid** *int* - id of a recording (defaults to 0)
+* *raises Exception* - on failed api call
